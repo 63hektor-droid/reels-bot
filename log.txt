@@ -1,27 +1,15 @@
 settings: MIN_VIEWS=5000 MAX_AGE_DAYS=14 PAGES=3 target=@my_reels_fa
-[funnyanimals_t_me] http=200 posts=56 videos=53 (no_link=1) | rejected: old=41 done=0 bad_length=0 low_views=12 no_laugh=0 | OK=0 | best_video_views=8580 newest=2026-11-28
-[animals_funny_videos] http=200 posts=60 videos=52 (no_link=1) | rejected: old=51 done=0 bad_length=0 low_views=1 no_laugh=0 | OK=0 | best_video_views=6480 newest=2026-11-23
-[funny1pet] http=200 posts=55 videos=32 (no_link=12) | rejected: old=14 done=0 bad_length=0 low_views=18 no_laugh=0 | OK=0 | best_video_views=2570 newest=2026-11-29
+[funnyanimals_t_me] http=200 posts=56 videos=53 (no_link=1) | rejected: old=41 done=0 bad_length=0 low_views=12 no_laugh=0 | OK=0 | best_video_views=8590 newest=2026-11-28
+[animals_funny_videos] http=200 posts=60 videos=52 (no_link=1) | rejected: old=51 done=0 bad_length=0 low_views=1 no_laugh=0 | OK=0 | best_video_views=6490 newest=2026-11-23
+[funny1pet] http=200 posts=56 videos=33 (no_link=11) | rejected: old=14 done=0 bad_length=0 low_views=19 no_laugh=0 | OK=0 | best_video_views=2570 newest=2026-11-29
 [you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=52 done=0 bad_length=0 low_views=5 no_laugh=0 | OK=0 | best_video_views=6230 newest=2026-11-26
-[cutehappystuffs] http=200 posts=58 videos=25 (no_link=0) | rejected: old=0 done=0 bad_length=0 low_views=24 no_laugh=1 | OK=0 | best_video_views=6330 newest=2026-11-28
-[nature] http=200 posts=60 videos=58 (no_link=2) | rejected: old=0 done=0 bad_length=0 low_views=52 no_laugh=0 | OK=6 | best_video_views=6480 newest=2026-11-28
+[cutehappystuffs] http=200 posts=58 videos=24 (no_link=0) | rejected: old=0 done=0 bad_length=0 low_views=23 no_laugh=1 | OK=0 | best_video_views=6340 newest=2026-11-29
+[nature] http=200 posts=60 videos=58 (no_link=2) | rejected: old=0 done=0 bad_length=0 low_views=52 no_laugh=0 | OK=6 | best_video_views=6550 newest=2026-11-29
 [tgrealnature] http=200 posts=60 videos=60 (no_link=0) | rejected: old=38 done=10 bad_length=0 low_views=10 no_laugh=0 | OK=2 | best_video_views=8310 newest=2026-11-28
-[keereker] http=200 posts=60 videos=34 (no_link=1) | rejected: old=0 done=0 bad_length=1 low_views=0 no_laugh=16 | OK=17 | best_video_views=24900 newest=2026-11-28
-25 candidate videos
-trying keereker/258674 (24800 views)
-[0;93m2026-11-29 02:43:46.852273754 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-  no speech, posting without subtitles
-  translated with gtx
-  failed (3): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-Traceback (most recent call last):
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
-    process(p)
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
-    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
-    raise RuntimeError(f"Telegram error: {r.text[:300]}")
-RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258670 (24700 views)
+[keereker] http=200 posts=60 videos=37 (no_link=0) | rejected: old=0 done=1 bad_length=0 low_views=6 no_laugh=14 | OK=16 | best_video_views=25200 newest=2026-11-29
+24 candidate videos
+trying keereker/258682 (24800 views)
+[0;93m2026-11-29 11:09:16.560880189 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
   speech found (lang=fa), subtitles burned
   translated with gtx
   failed (3): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
@@ -33,11 +21,10 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258683 (24600 views)
+trying keereker/258706 (23600 views)
+  no speech, posting without subtitles
   translated with gtx
-  speech found (lang=en), subtitles burned
-  translated with gtx
-  failed (3): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
     process(p)
@@ -46,7 +33,19 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258682 (24400 views)
+trying keereker/258686 (23300 views)
+  speech found (lang=fa), subtitles burned
+  translated with gtx
+  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+Traceback (most recent call last):
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
+    process(p)
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
+    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
+    raise RuntimeError(f"Telegram error: {r.text[:300]}")
+RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+trying keereker/258688 (23200 views)
   speech found (lang=fa), subtitles burned
   translated with gtx
   failed (2): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
@@ -58,10 +57,10 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258698 (20200 views)
+trying keereker/258698 (23100 views)
   speech found (lang=fa), subtitles burned
   translated with gtx
-  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+  failed (2): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
     process(p)

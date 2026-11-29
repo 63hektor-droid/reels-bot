@@ -650,7 +650,8 @@
   "keereker/258487",
   "keereker/258674",
   "keereker/258670",
-  "keereker/258683"
+  "keereker/258683",
+  "keereker/258682"
  ],
  "fails": {
   "plantainchipps/18469": 3,
@@ -1332,8 +1333,10 @@
   "keereker/258670": 3,
   "keereker/258674": 3,
   "keereker/258683": 3,
-  "keereker/258682": 2,
-  "keereker/258688": 1,
-  "keereker/258698": 1
+  "keereker/258682": 3,
+  "keereker/258688": 2,
+  "keereker/258698": 2,
+  "keereker/258706": 1,
+  "keereker/258686": 1
  }
 }
