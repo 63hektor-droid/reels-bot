@@ -1,30 +1,21 @@
 settings: MIN_VIEWS=5000 MAX_AGE_DAYS=14 PAGES=3 target=@my_reels_fa
-[funnyanimals_t_me] http=200 posts=56 videos=53 (no_link=1) | rejected: old=42 done=0 bad_length=0 low_views=11 no_laugh=0 | OK=0 | best_video_views=8630 newest=2026-11-28
-[animals_funny_videos] http=200 posts=60 videos=52 (no_link=1) | rejected: old=51 done=0 bad_length=0 low_views=1 no_laugh=0 | OK=0 | best_video_views=6520 newest=2026-11-23
-[funny1pet] http=200 posts=57 videos=34 (no_link=11) | rejected: old=16 done=0 bad_length=0 low_views=18 no_laugh=0 | OK=0 | best_video_views=2570 newest=2026-11-29
-[you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=52 done=0 bad_length=0 low_views=5 no_laugh=0 | OK=0 | best_video_views=6240 newest=2026-11-26
-[cutehappystuffs] http=200 posts=58 videos=24 (no_link=0) | rejected: old=0 done=0 bad_length=0 low_views=23 no_laugh=1 | OK=0 | best_video_views=6430 newest=2026-11-30
-[nature] http=200 posts=60 videos=58 (no_link=2) | rejected: old=0 done=0 bad_length=0 low_views=53 no_laugh=0 | OK=5 | best_video_views=5410 newest=2026-11-30
-[tgrealnature] http=200 posts=60 videos=60 (no_link=0) | rejected: old=39 done=10 bad_length=0 low_views=10 no_laugh=0 | OK=1 | best_video_views=8320 newest=2026-11-28
-[keereker] http=200 posts=60 videos=42 (no_link=3) | rejected: old=0 done=0 bad_length=1 low_views=5 no_laugh=23 | OK=13 | best_video_views=23600 newest=2026-11-30
-19 candidate videos
-trying keereker/258736 (23600 views)
-[0;93m2026-11-30 10:20:41.722098253 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[funnyanimals_t_me] http=200 posts=56 videos=53 (no_link=1) | rejected: old=42 done=0 bad_length=0 low_views=11 no_laugh=0 | OK=0 | best_video_views=8650 newest=2026-11-28
+[animals_funny_videos] http=200 posts=60 videos=52 (no_link=1) | rejected: old=51 done=0 bad_length=0 low_views=1 no_laugh=0 | OK=0 | best_video_views=6540 newest=2026-11-23
+[funny1pet] http=200 posts=57 videos=34 (no_link=11) | rejected: old=17 done=0 bad_length=0 low_views=17 no_laugh=0 | OK=0 | best_video_views=2570 newest=2026-11-29
+[you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=52 done=0 bad_length=0 low_views=5 no_laugh=0 | OK=0 | best_video_views=6240 newest=2026-11-30
+[cutehappystuffs] http=200 posts=55 videos=23 (no_link=0) | rejected: old=0 done=0 bad_length=0 low_views=23 no_laugh=0 | OK=0 | best_video_views=4220 newest=2026-11-30
+[nature] http=200 posts=60 videos=58 (no_link=2) | rejected: old=0 done=0 bad_length=0 low_views=54 no_laugh=0 | OK=4 | best_video_views=5630 newest=2026-11-30
+[tgrealnature] http=200 posts=60 videos=60 (no_link=0) | rejected: old=39 done=10 bad_length=0 low_views=10 no_laugh=0 | OK=1 | best_video_views=8330 newest=2026-11-28
+[keereker] http=200 posts=60 videos=37 (no_link=3) | rejected: old=0 done=0 bad_length=1 low_views=3 no_laugh=17 | OK=16 | best_video_views=23700 newest=2026-11-30
+21 candidate videos
+trying keereker/258772 (23700 views)
   no speech, posting without subtitles
-  translated with gtx
-  failed (2): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-Traceback (most recent call last):
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
-    process(p)
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
-    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
-    raise RuntimeError(f"Telegram error: {r.text[:300]}")
-RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258742 (20900 views)
-  translated with gtx
-  speech found (lang=fr), subtitles burned
-  translated with gtx
+  translate error (gtx, try 1): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (gtx, try 2): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (mymemory, try 1): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (mymemory, try 2): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (google, try 1): Server Error: You made too many requests to the server.According to google, you 
+  translate error (google, try 2): Server Error: You made too many requests to the server.According to google, you 
   failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
@@ -34,9 +25,48 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258768 (20300 views)
+trying keereker/258776 (23700 views)
+  no speech, posting without subtitles
+  translate error (gtx, try 1): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (gtx, try 2): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (mymemory, try 1): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (mymemory, try 2): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (google, try 1): Server Error: You made too many requests to the server.According to google, you 
+  translate error (google, try 2): Server Error: You made too many requests to the server.According to google, you 
+  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+Traceback (most recent call last):
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
+    process(p)
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
+    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
+    raise RuntimeError(f"Telegram error: {r.text[:300]}")
+RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+trying keereker/258784 (23500 views)
+  no speech, posting without subtitles
+  translate error (gtx, try 1): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (gtx, try 2): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (mymemory, try 1): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (mymemory, try 2): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (google, try 1): Server Error: You made too many requests to the server.According to google, you 
+  translate error (google, try 2): Server Error: You made too many requests to the server.According to google, you 
+  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+Traceback (most recent call last):
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
+    process(p)
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
+    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
+    raise RuntimeError(f"Telegram error: {r.text[:300]}")
+RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+trying keereker/258783 (23400 views)
   speech found (lang=fa), subtitles burned
-  translated with gtx
+  translate error (gtx, try 1): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (gtx, try 2): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (mymemory, try 1): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (mymemory, try 2): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (google, try 1): Server Error: You made too many requests to the server.According to google, you 
+  translate error (google, try 2): Server Error: You made too many requests to the server.According to google, you 
   failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
@@ -46,22 +76,14 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258750 (20300 views)
-  speech found (lang=fa), subtitles burned
-  translated with gtx
-  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-Traceback (most recent call last):
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
-    process(p)
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
-    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
-    raise RuntimeError(f"Telegram error: {r.text[:300]}")
-RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/258753 (20200 views)
-  translated with gtx
-  speech found (lang=ru), subtitles burned
-  translated with gtx
+trying keereker/258793 (17300 views)
+  no speech, posting without subtitles
+  translate error (gtx, try 1): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (gtx, try 2): 429 Client Error: Too Many Requests for url: https://translate.googleapis.com/tr
+  translate error (mymemory, try 1): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (mymemory, try 2): 429 Client Error: Too Many Requests for url: https://api.mymemory.translated.net
+  translate error (google, try 1): Server Error: You made too many requests to the server.According to google, you 
+  translate error (google, try 2): Server Error: You made too many requests to the server.According to google, you 
   failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
