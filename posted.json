@@ -655,7 +655,8 @@
   "keereker/258991",
   "keereker/259523",
   "keereker/259533",
-  "keereker/259540"
+  "keereker/259540",
+  "keereker/259555"
  ],
  "fails": {
   "plantainchipps/18469": 3,
@@ -1478,8 +1479,10 @@
   "funnyanimals_t_me/3927": 1,
   "keereker/259533": 3,
   "keereker/259540": 3,
-  "keereker/259546": 1,
-  "keereker/259555": 2,
-  "keereker/259556": 1
+  "keereker/259546": 2,
+  "keereker/259555": 3,
+  "keereker/259556": 2,
+  "keereker/259552": 1,
+  "keereker/259563": 1
  }
 }
