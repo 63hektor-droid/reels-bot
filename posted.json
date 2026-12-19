@@ -663,7 +663,9 @@
   "keereker/259586",
   "keereker/259587",
   "keereker/259632",
-  "keereker/259631"
+  "keereker/259631",
+  "keereker/259628",
+  "keereker/259644"
  ],
  "fails": {
   "plantainchipps/18469": 3,
@@ -1505,12 +1507,13 @@
   "keereker/259602": 2,
   "keereker/259612": 2,
   "keereker/259613": 1,
-  "keereker/259628": 2,
+  "keereker/259628": 3,
   "keereker/259621": 2,
   "keereker/259632": 3,
   "keereker/259631": 3,
-  "keereker/259644": 2,
-  "keereker/259653": 1,
-  "keereker/259643": 1
+  "keereker/259644": 3,
+  "keereker/259653": 2,
+  "keereker/259643": 2,
+  "keereker/259637": 1
  }
 }
