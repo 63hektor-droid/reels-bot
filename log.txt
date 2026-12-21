@@ -1,16 +1,16 @@
 settings: MIN_VIEWS=5000 MAX_AGE_DAYS=14 PAGES=3 target=@my_reels_fa
 [funnyanimals_t_me] http=200 posts=56 videos=52 (no_link=2) | rejected: old=38 done=0 bad_length=0 low_views=13 no_laugh=0 | OK=1 | best_video_views=17800 newest=2026-12-20
 [animals_funny_videos] http=200 posts=60 videos=51 (no_link=1) | rejected: old=51 done=0 bad_length=0 low_views=0 no_laugh=0 | OK=0 | best_video_views=7200 newest=2026-12-11
-[funny1pet] http=200 posts=59 videos=33 (no_link=13) | rejected: old=22 done=0 bad_length=0 low_views=11 no_laugh=0 | OK=0 | best_video_views=1430 newest=2026-12-20
-[you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=57 done=0 bad_length=0 low_views=0 no_laugh=0 | OK=0 | best_video_views=6890 newest=2026-12-06
-[cutehappystuffs] http=200 posts=53 videos=27 (no_link=1) | rejected: old=0 done=0 bad_length=0 low_views=27 no_laugh=0 | OK=0 | best_video_views=4080 newest=2026-12-21
-[nature] http=200 posts=60 videos=57 (no_link=3) | rejected: old=0 done=0 bad_length=0 low_views=46 no_laugh=0 | OK=11 | best_video_views=6160 newest=2026-12-21
-[tgrealnature] http=200 posts=60 videos=59 (no_link=1) | rejected: old=44 done=6 bad_length=0 low_views=9 no_laugh=0 | OK=0 | best_video_views=8550 newest=2026-12-20
-[keereker] http=200 posts=60 videos=41 (no_link=0) | rejected: old=0 done=0 bad_length=2 low_views=7 no_laugh=15 | OK=17 | best_video_views=24500 newest=2026-12-21
-29 candidate videos
-trying keereker/259719 (24400 views)
-[0;93m2026-12-21 07:28:19.406691643 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-  speech found (lang=fa), subtitles burned
+[funny1pet] http=200 posts=59 videos=32 (no_link=14) | rejected: old=21 done=0 bad_length=0 low_views=11 no_laugh=0 | OK=0 | best_video_views=1440 newest=2026-12-21
+[you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=57 done=0 bad_length=0 low_views=0 no_laugh=0 | OK=0 | best_video_views=6960 newest=2026-12-06
+[cutehappystuffs] http=200 posts=53 videos=27 (no_link=1) | rejected: old=0 done=0 bad_length=0 low_views=27 no_laugh=0 | OK=0 | best_video_views=4110 newest=2026-12-21
+[nature] http=200 posts=60 videos=57 (no_link=3) | rejected: old=0 done=0 bad_length=0 low_views=49 no_laugh=0 | OK=8 | best_video_views=5810 newest=2026-12-21
+[tgrealnature] http=200 posts=60 videos=59 (no_link=1) | rejected: old=44 done=6 bad_length=0 low_views=8 no_laugh=0 | OK=1 | best_video_views=8560 newest=2026-12-20
+[keereker] http=200 posts=60 videos=43 (no_link=1) | rejected: old=0 done=0 bad_length=1 low_views=11 no_laugh=14 | OK=17 | best_video_views=24600 newest=2026-12-21
+27 candidate videos
+trying keereker/259747 (24600 views)
+[0;93m2026-12-21 17:02:02.745195247 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  no speech, posting without subtitles
   translated with gtx
   failed (2): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
@@ -21,7 +21,7 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/259726 (23700 views)
+trying keereker/259748 (24400 views)
   speech found (lang=fa), subtitles burned
   translated with gtx
   failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
@@ -33,7 +33,7 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/259722 (23200 views)
+trying keereker/259742 (24000 views)
   speech found (lang=fa), subtitles burned
   translated with gtx
   failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
@@ -45,44 +45,20 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
-trying keereker/259737 (20200 views)
-  failed (1): tuple index out of range
+trying keereker/259743 (23600 views)
+  speech found (lang=fa), subtitles burned
+  translated with gtx
+  failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
     process(p)
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 410, in process
-    has_speech, segs, lang = transcribe(str(src), dur)
-                             ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 241, in transcribe
-    segments, info = model.transcribe(
-                     ^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/transcribe.py", line 876, in transcribe
-    audio = decode_audio(audio, sampling_rate=sampling_rate)
-            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/audio.py", line 52, in decode_audio
-    for frame in frames:
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/audio.py", line 107, in _resample_frames
-    for frame in itertools.chain(frames, [None]):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/audio.py", line 94, in _group_frames
-    for frame in frames:
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/faster_whisper/audio.py", line 84, in _ignore_invalid_frames
-    yield next(iterator)
-          ^^^^^^^^^^^^^^
-  File "av/container/input.py", line 298, in decode
-    for packet in self.demux(*args, **kwargs):
-    ^^^^^^^^^^^
-  File "av/container/input.py", line 207, in demux
-    streams: list[Stream] = self.streams.get(*args, **kwargs)
-    ^^^^^^^^^^^
-  File "av/container/streams.py", line 151, in av.container.streams.StreamContainer.get
-    selection.extend(self._get_streams(kwargs))
-    ^^^^^^^^^^^
-  File "av/container/streams.py", line 118, in _get_streams
-    yield streams[i]
-    ^^^^^^^^^^^
-IndexError: tuple index out of range
-trying keereker/259747 (20000 views)
-  no speech, posting without subtitles
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 421, in process
+    send_video(final, build_caption(clean_caption(p["text"]), p["channel"]))
+  File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
+    raise RuntimeError(f"Telegram error: {r.text[:300]}")
+RuntimeError: Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
+trying keereker/259753 (22900 views)
+  speech found (lang=fa), subtitles burned
   translated with gtx
   failed (1): Telegram error: {"ok":false,"error_code":400,"description":"Bad Request: chat not found"}
 Traceback (most recent call last):
