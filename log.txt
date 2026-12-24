@@ -2,14 +2,14 @@ settings: MIN_VIEWS=5000 MAX_AGE_DAYS=14 PAGES=3 target=@Samuraireader
 [funnyanimals_t_me] http=200 posts=56 videos=52 (no_link=2) | rejected: old=36 done=0 bad_length=0 low_views=15 no_laugh=0 | OK=1 | best_video_views=18300 newest=2026-12-22
 [animals_funny_videos] http=200 posts=60 videos=51 (no_link=1) | rejected: old=51 done=0 bad_length=0 low_views=0 no_laugh=0 | OK=0 | best_video_views=7260 newest=2026-12-11
 [funny1pet] http=200 posts=60 videos=31 (no_link=15) | rejected: old=20 done=0 bad_length=0 low_views=11 no_laugh=0 | OK=0 | best_video_views=1480 newest=2026-12-23
-[you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=57 done=0 bad_length=0 low_views=0 no_laugh=0 | OK=0 | best_video_views=7170 newest=2026-12-06
-[cutehappystuffs] http=200 posts=50 videos=29 (no_link=1) | rejected: old=0 done=0 bad_length=0 low_views=29 no_laugh=0 | OK=0 | best_video_views=4300 newest=2026-12-23
-[nature] http=200 posts=60 videos=57 (no_link=3) | rejected: old=0 done=0 bad_length=0 low_views=50 no_laugh=0 | OK=7 | best_video_views=5570 newest=2026-12-23
+[you_can_pet] http=200 posts=58 videos=57 (no_link=0) | rejected: old=57 done=0 bad_length=0 low_views=0 no_laugh=0 | OK=0 | best_video_views=7190 newest=2026-12-06
+[cutehappystuffs] http=200 posts=50 videos=29 (no_link=1) | rejected: old=0 done=0 bad_length=0 low_views=29 no_laugh=0 | OK=0 | best_video_views=4310 newest=2026-12-23
+[nature] http=200 posts=60 videos=57 (no_link=3) | rejected: old=0 done=0 bad_length=0 low_views=49 no_laugh=0 | OK=8 | best_video_views=5590 newest=2026-12-23
 [tgrealnature] http=200 posts=60 videos=59 (no_link=1) | rejected: old=44 done=4 bad_length=0 low_views=10 no_laugh=0 | OK=1 | best_video_views=8280 newest=2026-12-22
-[keereker] http=200 posts=60 videos=47 (no_link=1) | rejected: old=0 done=0 bad_length=1 low_views=7 no_laugh=20 | OK=19 | best_video_views=26200 newest=2026-12-23
-28 candidate videos
-trying keereker/259843 (23600 views)
-[0;93m2026-12-23 22:39:20.080592481 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[keereker] http=200 posts=60 videos=47 (no_link=1) | rejected: old=0 done=0 bad_length=1 low_views=0 no_laugh=25 | OK=21 | best_video_views=26200 newest=2026-12-23
+31 candidate videos
+trying keereker/259856 (24000 views)
+[0;93m2026-12-24 02:58:17.767171489 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
   speech found (lang=fa), subtitles burned
   translated with gtx
   failed (2): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
@@ -21,7 +21,7 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
-trying keereker/259856 (23300 views)
+trying keereker/259862 (24000 views)
   speech found (lang=fa), subtitles burned
   translated with gtx
   failed (1): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
@@ -33,10 +33,10 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
-trying keereker/259855 (23100 views)
+trying keereker/259855 (23900 views)
   speech found (lang=fa), subtitles burned
   translated with gtx
-  failed (2): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
+  failed (3): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
     process(p)
@@ -45,11 +45,10 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
-trying keereker/259848 (23000 views)
+trying keereker/259843 (23700 views)
+  speech found (lang=fa), subtitles burned
   translated with gtx
-  speech found (lang=ru), subtitles burned
-  translated with gtx
-  failed (2): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
+  failed (3): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
     process(p)
@@ -58,10 +57,10 @@ Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 398, in send_video
     raise RuntimeError(f"Telegram error: {r.text[:300]}")
 RuntimeError: Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
-trying keereker/259842 (22900 views)
-  speech found (lang=fa), subtitles burned
+trying keereker/259866 (23500 views)
+  no speech, posting without subtitles
   translated with gtx
-  failed (2): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
+  failed (1): Telegram error: {"ok":false,"error_code":403,"description":"Forbidden: bot is not a member of the channel chat"}
 Traceback (most recent call last):
   File "/home/runner/work/reels-bot/reels-bot/bot.py", line 447, in main
     process(p)
